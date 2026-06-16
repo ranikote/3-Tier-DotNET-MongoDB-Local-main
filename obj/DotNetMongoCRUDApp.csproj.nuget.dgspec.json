@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/bhagya/Downloads/3-Tier-DotNET-MongoDB-Local-main/DotNetMongoCRUDApp.csproj": {}
+  },
+  "projects": {
+    "/home/bhagya/Downloads/3-Tier-DotNET-MongoDB-Local-main/DotNetMongoCRUDApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/bhagya/Downloads/3-Tier-DotNET-MongoDB-Local-main/DotNetMongoCRUDApp.csproj",
+        "projectName": "DotNetMongoCRUDApp",
+        "projectPath": "/home/bhagya/Downloads/3-Tier-DotNET-MongoDB-Local-main/DotNetMongoCRUDApp.csproj",
+        "packagesPath": "/home/bhagya/.nuget/packages/",
+        "outputPath": "/home/bhagya/Downloads/3-Tier-DotNET-MongoDB-Local-main/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/bhagya/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Bootstrap": {
+              "target": "Package",
+              "version": "[5.3.3, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[2.28.0, )"
+            },
+            "jQuery": {
+              "target": "Package",
+              "version": "[3.7.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/snap/dotnet-sdk/256/sdk/8.0.407/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
